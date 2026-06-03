@@ -1,4 +1,4 @@
-class Cal:
+class cal:
     def add(self,a,b):
         print(a+b)
 
@@ -11,9 +11,9 @@ class Cal:
     def div(self,a,b):
         print(a/b)
 
-    obj = Cal()
+obj = cal ()
 
-    obj.add(10,12)
-    obj.sub(10,12)
-    obj.mul(10,12)
-    obj.div(10,12)
+obj.add(10,12)
+obj.sub(10,12)
+obj.mul(10,12)
+obj.div(10,12)

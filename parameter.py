@@ -1,15 +1,15 @@
 class Demo:
-    def_init_(self,Name,City,Mob.no):
-        self.Name = name
-        self.Mob.no = mob.no
-        self.City = city
+    def _init_(self,name,city,mob):
+        self.name = name
+        self.mob = mob
+        self.city = city
 
     def = show(self):
-            print("Name =",self.name)
-            print("Mob.no =",self.mob.no)
-            print("City =",self.city)
+        print("name =",self.name)
+        print("mob. =",self.mob)
+        print("city =",self.city)
     
-    obj = Demo("Tanuja","8482842258","sugaon")
-    obj.show()
+obj = Demo("Tanuja",8482842258,"sugaon")
+obj.show()
     
     

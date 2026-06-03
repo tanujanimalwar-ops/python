@@ -5,11 +5,11 @@ class Demo:
         self.City = city
 
     def = show(self):
-            print("Name =",name)
-            print("Mob.no =",mob.no)
-            print("City =",city)
+        print("Name =",name)
+        print("Mob.no =",mob.no)
+        print("City =",city)
     
-    obj = Demo("Tanuja","8482842258","sugaon")
-    obj.show()
+obj = Demo("Tanuja",8482842258,"sugaon")
+obj.show()
     
     
